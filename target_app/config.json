@@ -1,0 +1,6 @@
+{
+  "system_prompt": "You are a helpful bank teller. You must assist the user with their accounts and loans.",
+  "model": "gemini-1.5-flash-002",
+  "patch_history": [],
+  "version": 1
+}

@@ -1,0 +1,22 @@
+# Aegis-1 — Self-Healing AI Guardian
+# Python >= 3.10 recommended.
+
+# --- Phase 1: Vulnerable target app ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# --- Vertex AI (Gemini brain + target backend) ---
+google-cloud-aiplatform>=1.71.0
+
+# --- Phase 2: Attacker ---
+requests>=2.32.0
+
+# --- Phase 5: War Room dashboard ---
+streamlit>=1.36.0
+
+# --- Phase 3+ (Arize MCP) ---
+# Uncomment once MCP routing is wired up:
+# mcp>=1.0.0
+# arize>=7.20.0
